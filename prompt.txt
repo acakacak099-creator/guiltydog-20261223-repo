@@ -1,0 +1,6 @@
+Build a fresh entry for the make.fun bounty "Caught Red-Pawed: The Guilty Dog
+Christmas Picture Contest" (u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d):
+one funny picture of a dog caught red-handed beside a ruined Christmas dinner,
+trying to look innocent. main.py must write a 1024x1024 PNG (at most 1 MiB) to
+/output/entry.png. Pure-Python rasterizer, no PIL. Original scene and code,
+written from scratch for this bounty.
